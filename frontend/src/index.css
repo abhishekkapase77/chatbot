@@ -1,0 +1,8 @@
+/* Tailwind base styles */
+@tailwind base;
+
+/* Tailwind components (prebuilt classes like forms, buttons, etc.) */
+@tailwind components;
+
+/* Tailwind utilities (margin, padding, flex, grid, colors, etc.) */
+@tailwind utilities;
